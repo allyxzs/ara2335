@@ -14,7 +14,9 @@ Identifique fileiras de bancas, entregas e circulação de pedestres.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2335/actions).
 
